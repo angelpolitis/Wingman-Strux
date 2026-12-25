@@ -5,7 +5,7 @@
      * Creation Date:   Sep 18 2022
      * Last Modified:   Mar 17 2026
      *
-     * Copyright (c) 2022-2026 Angel Politis <info@angelpolitis.com>
+     * Copyright (c) 2022-2026 Angel Politis <apolitis@calideck.com>
      * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
      * If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
      */
@@ -26,7 +26,7 @@
     /**
      * Represents a node of a tree.
      * @package Wingman\Strux
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class Node implements ArrayAccess, IteratorAggregate, JsonSerializable {

@@ -5,7 +5,7 @@
      * Creation Date:   Mar 14 2026
      * Last Modified:   Mar 17 2026
      *
-     * Copyright (c) 2026-2026 Angel Politis <info@angelpolitis.com>
+     * Copyright (c) 2026-2026 Angel Politis <apolitis@calideck.com>
      * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
      * If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
      */
@@ -34,7 +34,7 @@
          * another signal → another dispatch → infinite recursion. The guard silently drops
          * any emission attempt that arrives while a dispatch is already in progress.
          * @package Wingman\Strux\Bridge\Corvus
-         * @author Angel Politis <info@angelpolitis.com>
+         * @author Angel Politis <apolitis@calideck.com>
          * @since 1.0
          */
         class Emitter extends \Wingman\Corvus\Emitter {
@@ -70,7 +70,7 @@
          * A null-object stub that replaces the Corvus `Emitter` when `Wingman/Corvus` is not
          * installed. Every method returns `$this` and no signals are ever fired.
          * @package Wingman\Strux\Bridge\Corvus
-         * @author Angel Politis <info@angelpolitis.com>
+         * @author Angel Politis <apolitis@calideck.com>
          * @since 1.0
          */
         class Emitter {

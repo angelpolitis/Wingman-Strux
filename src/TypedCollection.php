@@ -5,7 +5,7 @@
      * Creation Date:   Nov 18 2025
      * Last Modified:   Mar 17 2026
      *
-     * Copyright (c) 2025-2026 Angel Politis <info@angelpolitis.com>
+     * Copyright (c) 2025-2026 Angel Politis <apolitis@calideck.com>
      * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
      * If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
      */
@@ -19,7 +19,7 @@
      * activate enforcement. Direct instantiation of this class is intentionally disallowed —
      * use a subclass that specifies the target type.
      * @package Wingman\Strux
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     abstract class TypedCollection extends Collection {
