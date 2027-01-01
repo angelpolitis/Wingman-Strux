@@ -5,12 +5,12 @@
      * Creation Date:   Mar 16 2026
      * Last Modified:   Mar 17 2026
      *
-     * Copyright (c) 2026-2026 Angel Politis <info@angelpolitis.com>
+     * Copyright (c) 2026-2026 Angel Politis <apolitis@calideck.com>
      * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
      * If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
      */
 
-    use Wingman\Argus\Tester;
+    use Wingman\Argus\Testing\Tester;
 
     require_once __DIR__ . "/../autoload.php";
 
